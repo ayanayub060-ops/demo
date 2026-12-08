@@ -1,2 +1,3 @@
 # demo
-this is may first git reposiory
+this is may first git repository
+author - ayan 
